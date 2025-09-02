@@ -1,0 +1,437 @@
+{
+	"info": {
+		"_postman_id": "6feed296-f023-4ba1-80f4-e06df05669fd",
+		"name": "Assessment",
+		"description": "Postman collection for testing the create product endpoint",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45376589"
+	},
+	"item": [
+		{
+			"name": "Create Product",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"iPhone 15 Pro\",\n  \"description\": \"Latest iPhone with advanced camera system and A17 Pro chip\",\n  \"price\": 999.99,\n  \"imageUrl\": \"https://example.com/images/iphone15pro.jpg\",\n  \"categories\": [\"Smartphones\", \"Electronics\"],\n  \"brand\": \"Apple\",\n  \"stockLevel\": 50,\n  \"averageRating\": 4.5,\n  \"totalRatings\": 1250,\n  \"attributes\": {\n    \"color\": \"Titanium\",\n    \"storage\": \"256GB\",\n    \"screenSize\": \"6.1 inches\"\n  }\n}"
+				},
+				"url": {
+					"raw": "{{baseUrl}}/products",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"products"
+					]
+				},
+				"description": "Creates a new product with all required and optional fields"
+			},
+			"response": []
+		},
+		{
+			"name": "{{baseUrl}}/products",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/products",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "{{baseUrl}}/products/68b2e1d4e3a2b964dd9f7d5c",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "   {\r\n     \"name\": \"iPhone 15 Pro 22\",\r\n     \"description\": \"Latest iPhone with advanced features\",\r\n     \"price\": 999.99,\r\n     \"imageUrl\": \"https://example.com/iphone15pro.jpg\",\r\n     \"categories\": [\"smartphones\", \"electronics\"],\r\n     \"brand\": \"Apple\"\r\n   }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseUrl}}/products/68b2e1d4e3a2b964dd9f7d5c",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"products",
+						"68b2e1d4e3a2b964dd9f7d5c"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "{{baseUrl}}/products/68b2e1d4e3a2b964dd9f7d5c",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "   {\r\n     \"name\": \"iPhone 15 Pro 22\",\r\n     \"description\": \"Latest iPhone with advanced features\",\r\n     \"price\": 999.99,\r\n     \"imageUrl\": \"https://example.com/iphone15pro.jpg\",\r\n     \"categories\": [\"smartphones\", \"electronics\"],\r\n     \"brand\": \"Apple\"\r\n   }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/products/68b2e1d4e3a2b964dd9f7d5c",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"products",
+								"68b2e1d4e3a2b964dd9f7d5c"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Security-Policy",
+							"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Resource-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Origin-Agent-Cluster",
+							"value": "?1"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "no-referrer"
+						},
+						{
+							"key": "Strict-Transport-Security",
+							"value": "max-age=15552000; includeSubDomains"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "X-DNS-Prefetch-Control",
+							"value": "off"
+						},
+						{
+							"key": "X-Download-Options",
+							"value": "noopen"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "SAMEORIGIN"
+						},
+						{
+							"key": "X-Permitted-Cross-Domain-Policies",
+							"value": "none"
+						},
+						{
+							"key": "X-XSS-Protection",
+							"value": "0"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "473"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"1d9-q1xZC9m1oKGM/JD9AZafTCM2i3w\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 30 Aug 2025 11:37:30 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Product updated successfully\",\n    \"product\": {\n        \"_id\": \"68b2e1d4e3a2b964dd9f7d5c\",\n        \"name\": \"iPhone 15 Pro 22\",\n        \"description\": \"Latest iPhone with advanced features\",\n        \"price\": 999.99,\n        \"imageUrl\": \"https://example.com/iphone15pro.jpg\",\n        \"categories\": [\n            \"smartphones\",\n            \"electronics\"\n        ],\n        \"brand\": \"Apple\",\n        \"attributes\": {},\n        \"stockLevel\": 0,\n        \"averageRating\": 0,\n        \"totalRatings\": 0,\n        \"createdAt\": \"2025-08-30T11:34:44.771Z\",\n        \"updatedAt\": \"2025-08-30T11:37:30.019Z\",\n        \"__v\": 0,\n        \"id\": \"68b2e1d4e3a2b964dd9f7d5c\"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "{{baseUrl}}/products/68b2e1d4e3a2b964dd9f7d5c",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/products/68b2e1d4e3a2b964dd9f7d5c",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"products",
+						"68b2e1d4e3a2b964dd9f7d5c"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "{{baseUrl}}/products/68b2e1d4e3a2b964dd9f7d5c",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/products/68b2e1d4e3a2b964dd9f7d5c",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"products",
+								"68b2e1d4e3a2b964dd9f7d5c"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Security-Policy",
+							"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Resource-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Origin-Agent-Cluster",
+							"value": "?1"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "no-referrer"
+						},
+						{
+							"key": "Strict-Transport-Security",
+							"value": "max-age=15552000; includeSubDomains"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "X-DNS-Prefetch-Control",
+							"value": "off"
+						},
+						{
+							"key": "X-Download-Options",
+							"value": "noopen"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "SAMEORIGIN"
+						},
+						{
+							"key": "X-Permitted-Cross-Domain-Policies",
+							"value": "none"
+						},
+						{
+							"key": "X-XSS-Protection",
+							"value": "0"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "42"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"2a-a+2htZNpkCDaj0ausIFBiheaYZ4\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 30 Aug 2025 11:39:10 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Product deleted successfully\"\n}"
+				}
+			]
+		},
+		{
+			"name": "{{baseUrl}}/products/68b2e2fc7a49e497685564ee",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/products/68b2e2fc7a49e497685564ee",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"products",
+						"68b2e2fc7a49e497685564ee"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "{{baseUrl}}/products/68b2e2fc7a49e497685564ee",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/products/68b2e2fc7a49e497685564ee",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"products",
+								"68b2e2fc7a49e497685564ee"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Security-Policy",
+							"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Resource-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Origin-Agent-Cluster",
+							"value": "?1"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "no-referrer"
+						},
+						{
+							"key": "Strict-Transport-Security",
+							"value": "max-age=15552000; includeSubDomains"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "X-DNS-Prefetch-Control",
+							"value": "off"
+						},
+						{
+							"key": "X-Download-Options",
+							"value": "noopen"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "SAMEORIGIN"
+						},
+						{
+							"key": "X-Permitted-Cross-Domain-Policies",
+							"value": "none"
+						},
+						{
+							"key": "X-XSS-Protection",
+							"value": "0"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "417"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"1a1-9ajwl32RzM1fwjmcIwvqqC9Phg4\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 30 Aug 2025 11:39:53 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"_id\": \"68b2e2fc7a49e497685564ee\",\n    \"name\": \"iPhone 15 Pro\",\n    \"description\": \"Latest iPhone with advanced features\",\n    \"price\": 999.99,\n    \"imageUrl\": \"https://example.com/iphone15pro.jpg\",\n    \"categories\": [\n        \"smartphones\",\n        \"electronics\"\n    ],\n    \"brand\": \"Apple\",\n    \"attributes\": {},\n    \"stockLevel\": 0,\n    \"averageRating\": 0,\n    \"totalRatings\": 0,\n    \"createdAt\": \"2025-08-30T11:39:40.383Z\",\n    \"updatedAt\": \"2025-08-30T11:39:40.383Z\",\n    \"__v\": 0,\n    \"id\": \"68b2e2fc7a49e497685564ee\"\n}"
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:3000",
+			"type": "string"
+		}
+	]
+}

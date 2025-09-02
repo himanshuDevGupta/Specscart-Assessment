@@ -1,0 +1,283 @@
+[{
+  "_id": {
+    "$oid": "68b2e2fc7a49e497685564ee"
+  },
+  "name": "iPhone 15 Pro",
+  "description": "Latest iPhone with advanced features",
+  "price": 999.99,
+  "imageUrl": "https://images.openai.com/thumbnails/url/NpGFpnicDcnhDkJAAADgJzp0YdhauyiSibKSPzfdXUhxckwv1fv0NvX9_b6fUgjeW7LMGvJ6c8EoENcGSkUvclERibRPuS9bzqumWHaL_1kopKZLYlIFlxbA3ke6M7LVoRrGzOlqxcY8nYyHmHkgifGd4vWuwFtXL2uXNik09waI6k4dRhUow8QgDhLVC1AUayjXO0c75wHZhH42ZxTF7c0OAfZyRzlNgMDjD-bWPAo",
+  "categories": [
+    "smartphones",
+    "electronics"
+  ],
+  "brand": "Apple",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-08-30T11:39:40.383Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-30T11:39:40.383Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b2e3bb7a49e497685564f1"
+  },
+  "name": "Sony WH-1000XM5",
+  "description": "Industry-leading noise-cancelling wireless headphones",
+  "price": 349.99,
+  "imageUrl": "https://images.openai.com/thumbnails/url/D_NZN3icDcltDoIgAADQE5WVrtCtNSVqy-XXUqo_TUHNVgKCkZ2q63Sben_f93NVikvHMMqWdANXJR2pop2Na6ly1ZAxYQ9DXhnnTVuvxPJ_jhtQe0uSWt6OOGIa4m5i9z0EqIRYsGSXDw8widIM-Sg0odlLUp5SYNkFX-hp8vJDei_qpwf2rqhEBajb-Z1F5d3zLtUBm4fRe8iCmKFzzuapNp-R2KzjJHStJoSF_gGxXz6z",
+  "categories": [
+    "headphones",
+    "audio"
+  ],
+  "brand": "Sony",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-08-30T11:42:51.091Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-30T11:42:51.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b2e3c27a49e497685564f3"
+  },
+  "name": "Nike Air Max 270",
+  "description": "Lightweight and stylish running shoes",
+  "price": 159.99,
+  "imageUrl": "https://images.openai.com/thumbnails/url/NBPROHicDclJDoIwAADAF7EbtsQYqFESFQUJAS4ECgIKtNBalkf5H3-jc53vp6YUE1MQyh6OC6ZlwdG8l_iK0Iw2kIeoE0iNMG76ajds_2dabmEcoc8eiZQkdrFCp1VkcW0H8pz3dbrG04YLgJe9OXLy4ovDNKWzGc2kyE81KzxESHSUlwzVeQynBWIypmfgVp6voUUOggnkYp9OBbJ0owTsDq56rKrsFsk6q39Lhj4a",
+  "categories": [
+    "footwear",
+    "sportswear"
+  ],
+  "brand": "Nike",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-08-30T11:42:58.495Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-30T11:42:58.495Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b5b30c75f7cffa2d792c80"
+  },
+  "name": "Specscart Edge Black",
+  "description": "Premium handcrafted prescription glasses with sleek black full-rim frame. Designed for everyday comfort and durability.",
+  "price": 49,
+  "imageUrl": "https://res.cloudinary.com/dd3imqqn7/image/upload/c_limit,w_384/f_auto/q_auto/v1733391450/products/beswick/beswick-3/file_siwrwy?_a=BAVAZGID0",
+  "categories": [
+    "glasses",
+    "eyewear",
+    "prescription"
+  ],
+  "brand": "Specscart",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-09-01T14:51:56.998Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T14:51:56.998Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b5b35875f7cffa2d792c8c"
+  },
+  "name": "ROB TA2",
+  "description": "Mixed-material browline frame with a refined look.",
+  "price": 59.99,
+  "imageUrl": "https://res.cloudinary.com/dd3imqqn7/image/upload/c_limit,w_1920/f_auto/q_auto/v1733392077/products/rob-ta/rob-ta2/file_pynils?_a=BAVAZGID0",
+  "categories": [
+    "glasses",
+    "eyewear",
+    "prescription"
+  ],
+  "brand": "Tom Archer",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-09-01T14:53:12.852Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T14:53:12.852Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b5b66e75f7cffa2d792d28"
+  },
+  "name": "FLETCHER 1",
+  "description": "Sleek full-rim round glasses for everyday wear.",
+  "price": 39.99,
+  "imageUrl": "https://res.cloudinary.com/dd3imqqn7/image/upload/c_limit,w_1920/f_auto/q_auto/v1733391303/products/fletcher/fletcher-1/file_pkrn9v?_a=BAVAZGID0",
+  "categories": [
+    "glasses",
+    "eyewear",
+    "prescription"
+  ],
+  "brand": "Tom Archer",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-09-01T15:06:22.728Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T15:06:22.728Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b5b6fc75f7cffa2d792d34"
+  },
+  "name": "ALDERSHOT 2",
+  "description": "Gunmetal geometric full-rim metal glasses with brushed finish—modern and premium for professionals.",
+  "price": 59.99,
+  "imageUrl": "https://res.cloudinary.com/dd3imqqn7/image/upload/v1733390953/products/turville/turville-2/file_bccdlz.webp",
+  "categories": [
+    "glasses",
+    "eyewear",
+    "prescription"
+  ],
+  "brand": "Specscart",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-09-01T15:08:44.835Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T15:08:44.835Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b5b71d75f7cffa2d792d36"
+  },
+  "name": "CRUMPSALL 2",
+  "description": "Matte dove white square frame with blue stripes—sophisticated and versatile for everyday wear.",
+  "price": 59.99,
+  "imageUrl": "https://res.cloudinary.com/dd3imqqn7/image/upload/v1756187806/products/arles/arles-2/file_dehe74.webp",
+  "categories": [
+    "glasses",
+    "eyewear",
+    "prescription"
+  ],
+  "brand": "Specscart",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-09-01T15:09:17.494Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T15:09:17.494Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b5b74275f7cffa2d792d38"
+  },
+  "name": "HOUNSLOW 2",
+  "description": "Black and gold acetate round glasses combining sleek aesthetics with comfort—crafted in the UK.",
+  "price": 69.99,
+  "imageUrl": "https://res.cloudinary.com/dd3imqqn7/image/upload/v1733390847/products/tunstead/tunstead-2/file_v5vfph.webp",
+  "categories": [
+    "glasses",
+    "eyewear",
+    "prescription"
+  ],
+  "brand": "Specscart",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-09-01T15:09:54.078Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T15:09:54.078Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b5b75975f7cffa2d792d3a"
+  },
+  "name": "HIGHGATE 2-S2",
+  "description": "Clear acetate geometric frame with green-tinted lenses and transparent gold temples—ideal for stylish sun protection.",
+  "price": 69.99,
+  "imageUrl": "https://res.cloudinary.com/dd3imqqn7/image/upload/v1740241099/products/tim-op/tim-op2/file_jyxul4.webp",
+  "categories": [
+    "glasses",
+    "sunglasses",
+    "eyewear"
+  ],
+  "brand": "Specscart",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-09-01T15:10:17.504Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T15:10:17.504Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b5b76e75f7cffa2d792d3c"
+  },
+  "name": "EXHALL 2",
+  "description": "Crystal grey designer square glasses with acetate frame and grey tortoise temples—perfect for formal or smart-casual looks.",
+  "price": 59.99,
+  "imageUrl": "https://res.cloudinary.com/dd3imqqn7/image/upload/v1740241099/products/tim-op/tim-op2/file_jyxul4.webp",
+  "categories": [
+    "glasses",
+    "eyewear",
+    "prescription"
+  ],
+  "brand": "Specscart",
+  "attributes": {},
+  "stockLevel": 0,
+  "averageRating": 0,
+  "totalRatings": 0,
+  "createdAt": {
+    "$date": "2025-09-01T15:10:38.918Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-01T15:10:38.918Z"
+  },
+  "__v": 0
+}]
